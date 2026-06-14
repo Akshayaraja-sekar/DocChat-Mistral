@@ -1,0 +1,17 @@
+streamlit
+python-dotenv
+
+langchain==0.1.17
+langchain-community
+langchain-core
+langchain-mistralai
+
+faiss-cpu
+
+sentence-transformers
+
+numpy==1.26.4
+
+pypdf
+
+pydantic<2.8
